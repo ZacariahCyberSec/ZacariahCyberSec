@@ -49,7 +49,8 @@ I actively build real-world cybersecurity labs and document them on GitHub.
 
 ## 📜 Certifications
 - ✅ Google Cybersecurity Professional Certificate – **Completed**
-- ✅ IBM Cybersecurity Analyst Certificate – **Completed**
+- ✅ IBM SkillsBuild Data Analytics Certificate – **Completed**
+- ✅ IBM SkillsBuild Cybersecurity Certificate – **Completed**
 - 🟡 CompTIA CySA+ (CS0-003) – *Studying*
 
 ---
