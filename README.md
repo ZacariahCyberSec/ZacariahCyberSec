@@ -47,11 +47,40 @@ I actively build real-world cybersecurity labs and document them on GitHub.
 
 ---
 
-## 📜 Certifications
-- ✅ Google Cybersecurity Professional Certificate – **Completed**
-- ✅ IBM SkillsBuild Data Analytics Certificate – **Completed**
-- ✅ IBM SkillsBuild Cybersecurity Certificate – **Completed**
-- 🟡 CompTIA CySA+ (CS0-003) – *Studying*
+## 📜 Certifications & Professional Development
+
+### 🛡️ Cybersecurity Certifications
+- ✅ Google Cybersecurity Professional Certificate
+- ✅ IBM SkillsBuild Cybersecurity Certificate
+
+### 🔐 IBM SkillsBuild – Cybersecurity Badges
+- ✅ Incident Response and Systems Forensics
+- ✅ Security Operations and Management
+- ✅ Vulnerability Management
+- ✅ Cloud Security
+- ✅ System and Network Security
+- ✅ Governance, Risk, Compliance, and Data Privacy
+- ✅ Data Classification
+
+### 📊 Data Analytics & Data Management
+- ✅ IBM SkillsBuild Data Analytics Certificate
+- ✅ Data Collection and Analysis
+- ✅ Data Preparation for Analysis
+- ✅ Data Visualization and Presentation
+- ✅ Introduction to Inferential and Descriptive Statistics
+- ✅ Data Usability for Organizations
+
+### 🤖 AI Governance & Risk Management
+- ✅ AI Efficiencies and Governance
+- ✅ Responsible AI and Risk Management
+
+### 💼 Additional Professional Qualifications
+- ✅ Commonwealth Bank – Introduction to Cybersecurity Job Simulation (Forage)
+- ✅ Certificate to Teach English as a Foreign Language (CTEFL)
+- ✅ International Business Management
+
+### 📚 Currently Studying
+- 🟡 CompTIA CySA+ (CS0-003)
 
 ---
 
